@@ -2,8 +2,10 @@
 
 ## About
 <img width="2464" height="1848" alt="Eaton_Fire_on_2025-1-8_(cropped)" src="https://github.com/user-attachments/assets/57f10999-ca0b-43b8-82e0-f29a68bdec59" />
-Image by Matt Muller
-This repository creates a map of the 2025 Eaton and Pallisades Fires in LA over infrared false color imagery in the first notebook and shows the land cover statistics of the burned areas of the fires in order to show the invisible ways the fires affected the LA landscape.
+Image by Matt Muller/
+
+
+This repository creates a map of the 2025 Eaton and Pallisades Fires in LA over infrared false color imagery in LA-Fires-in-False-Color.ipynb, the first notebook, and in the second notebook, LandCoverStatistics.ipynb shows the land cover statistics of the burned areas of the fires in order to show the invisible ways the fires affected the LA landscape.
 
 ### Highlights
 The most important takeaways of these repository are simple data wrangling of xarrays and raster data, using a mixture of geopandas, matplotlib, and xarray to graph data, and showing how false color imagery can let you see unknown changes in the landscape through other wavelengths. Additionally, this repository also explores how to do catalog searches with pystac_client, clipping geometries, and keeping CRS's consistent throughout spatial analysis.
