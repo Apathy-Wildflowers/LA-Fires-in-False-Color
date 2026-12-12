@@ -20,7 +20,7 @@ The repository is structured as shown below:
 -README.md
 
 ## Data
-Data in this analysis is not contained within this repository, but was downloaded from CAL FIRE and Landsat Collection 2 Level-2.
+Data in this analysis is not contained within this repository, but was downloaded from CAL FIRE and Landsat Collection 2 Level-2, along with retrieved from Microsoft planetary computer.
 
 ## References
 Microsoft planetary computer. (2025). Landsat Collection 2 Level-2. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
