@@ -10,6 +10,11 @@ The most important takeaways of these repository are simple data wrangling of xa
 
 ## Repository Structure
 The repository is structured as shown below:
+**LA-Fires-in-False-Color**\
+-.gitignore\
+-LA-Fires-in-False-Color.ipynb\
+-LandCoverStatistics.ipynb\
+-README.md
 
 ## Data
 Data in this analysis is not contained within this repository, but was downloaded from CAL FIRE and Landsat Collection 2 Level-2.
